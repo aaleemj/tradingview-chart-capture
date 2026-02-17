@@ -1,0 +1,32 @@
+[
+  {
+    "name": "sessionid",
+    "value": "YOUR_SESSION_ID",
+    "domain": ".tradingview.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true
+  },
+  {
+    "name": "sessionid_sign",
+    "value": "YOUR_SESSION_ID_SIGN",
+    "domain": ".tradingview.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true
+  },
+  {
+    "name": "device_t",
+    "value": "YOUR_DEVICE_TOKEN",
+    "domain": ".tradingview.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true
+  },
+  {
+    "name": "cookiePrivacyPreferenceBannerProduction",
+    "value": "consented",
+    "domain": ".tradingview.com",
+    "path": "/"
+  }
+]
