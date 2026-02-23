@@ -185,7 +185,12 @@ def fetch_screenshot(symbol, exchange, interval, layout_id, output_path, access_
 
     # Make request
     try:
-        response = requests.get('https://api.screenshotone.com/take', params=params, timeout=30)
+        try:
+            response = requests.get('https://api.picra.ai/take', params=params, timeout=30)
+            if response.status_code != 200:
+                response = requests.get('https://api.screenshotone.com/take', params=params, timeout=30)
+        except Exception:
+            response = requests.get('https://api.screenshotone.com/take', params=params, timeout=30)
 
         if response.status_code != 200:
             return {
